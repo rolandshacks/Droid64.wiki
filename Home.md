@@ -6,6 +6,10 @@ Droid64 is a C64 emulator running on Android devices.
 
 Special support for TV devices such as the Amazon TV Stick has been built in, including great integration for remote controls. Additionally, support for gamepads is a key feature - as classic gaming is't great fun on touch screens. Important to note is that important C64 keyboard functionality is mapped to gamepad buttons (there's now a real "any key" ).
 
+## Download droid64 APK
+
+- [Droid64 v1.0.0](https://github.com/rosc77/Droid64/blob/master/release/org.codewiz.droid64-1.0.0.apk)
+
 ## Placing C64 files
 
 Droid64 scans the following directories for disks (D64), tapes (T64) and snapshot files:
