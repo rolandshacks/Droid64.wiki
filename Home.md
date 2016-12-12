@@ -23,6 +23,8 @@ Droid64 scans the following directories for disks (D64), tapes (T64) and snapsho
 
 In addition, every directory is scanned for archive files "c64.zip" and "droid64.zip" allowing to easily deploy a whole package of disks, tapes and snapshots to a device.
 
+In case you want to quickly start downloaded games from your device without further preparation, enable the "scan ZIP files" option. If enabled, all ZIP files (not only c64.zip and droid64.zip) will be scanned for C64 disks and tapes.
+
 ## Using touch screen
 
 Using a touch input (on smartphones and tablets) allows a multitude of things:
